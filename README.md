@@ -1,6 +1,6 @@
 # Annotated Data
 
-The data in this repository is describe in the [DutchCemCor website](https://github.com/cltl/dutchwordnet.io).
+The data in this repository is describe in the [DutchSemCor website](https://github.com/cltl/dutchwordnet.io).
 This repository contains Dutch corpus data that was sense annotated by the machine. For the human annotated data see: [DutchSemCor](https://github.com/cltl/dutchsemcor).
 
 - MACHINE-SONAR
